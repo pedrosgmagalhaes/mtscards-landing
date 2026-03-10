@@ -1,0 +1,6 @@
+import{c as e}from"./index-BSHbdVZn.js";/**
+ * @license lucide-react v0.475.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const r=[["path",{d:"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8",key:"1357e3"}],["path",{d:"M3 3v5h5",key:"1xhq8a"}],["path",{d:"M12 7v5l4 2",key:"1fdv2h"}]],l=e("History",r),i="data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='utf-8'?%3e%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201326.1%201410.3'%3e%3cellipse%20fill='%23E6007A'%20cx='663'%20cy='147.9'%20rx='254.3'%20ry='147.9'/%3e%3cellipse%20fill='%23E6007A'%20cx='663'%20cy='1262.3'%20rx='254.3'%20ry='147.9'/%3e%3cellipse%20fill='%23E6007A'%20transform='matrix(0.5%20-0.866%200.866%200.5%20-279.1512%20369.5916)'%20cx='180.5'%20cy='426.5'%20rx='254.3'%20ry='148'/%3e%3cellipse%20fill='%23E6007A'%20transform='matrix(0.5%20-0.866%200.866%200.5%20-279.1552%201483.9517)'%20cx='1145.6'%20cy='983.7'%20rx='254.3'%20ry='147.9'/%3e%3cellipse%20fill='%23E6007A'%20transform='matrix(0.866%20-0.5%200.5%200.866%20-467.6798%20222.044)'%20cx='180.5'%20cy='983.7'%20rx='148'%20ry='254.3'/%3e%3cellipse%20fill='%23E6007A'%20transform='matrix(0.866%20-0.5%200.5%200.866%20-59.8007%20629.9254)'%20cx='1145.6'%20cy='426.6'%20rx='147.9'%20ry='254.3'/%3e%3c/svg%3e";export{l as H,i as d};

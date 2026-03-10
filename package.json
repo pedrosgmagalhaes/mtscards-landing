@@ -1,0 +1,23 @@
+{
+  "name": "mtscards-landing",
+  "version": "1.0.0",
+  "description": "MTS Cards Landing Page - Static Site",
+  "private": true,
+  "homepage": "https://mtscards.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PixOnChain/mtscards-landing.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "mtscards",
+    "landing",
+    "static"
+  ],
+  "author": "",
+  "license": "MIT"
+}
